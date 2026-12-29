@@ -17,7 +17,7 @@ Technologies: RabbitMQ, Docker
 
 
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=leonardo849&layout=compact&theme=nightowl&langs_count=8)](https://github.com/anuraghazra/github-readme-stats)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=leonardo849)](https://github.com/stats-organization/github-stats-extended)
 <!--
 **leonardo849/leonardo849** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
