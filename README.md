@@ -5,6 +5,7 @@ My name is Leonardo, I'm a backend dev from Brazil.
 
 
 Languages: JS, TS, GO, SQL
+
 Technologies: RabbitMQ, Docker
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
